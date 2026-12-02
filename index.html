@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2563eb">
+    <title>DONATION COUNTER | 募金集計システム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo-icon">¥</div>
+            <div>
+                <h1>DONATION COUNTER</h1>
+                <p>募金集計システム</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="summary">
+            <p class="summary-label">募金合計金額</p>
+
+            <div class="total-amount" id="totalAmount">
+                ¥0
+            </div>
+
+            <p class="english-label">TOTAL DONATIONS</p>
+
+            <div class="summary-details">
+                <div>
+                    <span>合計枚数</span>
+                    <strong id="totalCount">0 枚</strong>
+                </div>
+                <div>
+                    <span>紙幣合計</span>
+                    <strong id="billTotal">¥0</strong>
+                </div>
+                <div>
+                    <span>硬貨合計</span>
+                    <strong id="coinTotal">¥0</strong>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-heading">
+            <h2>金種別集計</h2>
+            <span id="saveStatus">自動保存対応</span>
+        </div>
+
+        <div class="money-grid">
+
+            <section class="money-card">
+                <div class="card-heading">
+                    <div>
+                        <h2>紙幣</h2>
+                        <p>BANKNOTES</p>
+                    </div>
+                    <strong id="billSubtotal">¥0</strong>
+                </div>
+
+                <div class="table-heading">
+                    <span>金種</span>
+                    <span>枚数</span>
+                    <span>小計</span>
+                </div>
+
+                <div id="billList"></div>
+            </section>
+
+            <section class="money-card">
+                <div class="card-heading">
+                    <div>
+                        <h2>硬貨</h2>
+                        <p>COINS</p>
+                    </div>
+                    <strong id="coinSubtotal">¥0</strong>
+                </div>
+
+                <div class="table-heading">
+                    <span>金種</span>
+                    <span>枚数</span>
+                    <span>小計</span>
+                </div>
+
+                <div id="coinList"></div>
+            </section>
+
+        </div>
+
+        <div class="actions">
+            <button id="resetButton" class="button secondary">
+                ↻ リセット
+            </button>
+
+            <button id="copyButton" class="button primary">
+                集計結果をコピー
+            </button>
+        </div>
+
+        <p id="message" role="status" aria-live="polite"></p>
+
+        <footer>
+            DONATION COUNTER
+            <p>Donation Calculation System</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
